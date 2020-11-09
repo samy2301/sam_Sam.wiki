@@ -7,4 +7,4 @@
 >>>- **Vice président:** _Nohoum Doumbia_
 
 <img width ="800" height ="500" src= "C:\Users\Utilisateur\Pictures\Camera Roll.jpg"><br>
--<h1 align ="center"> Ceci est un titre </h1>
+<h1 align ="center"> Ceci est un titre </h1>
