@@ -1,6 +1,6 @@
 # Welcome to the sam_Sam wiki!
 
-<h6 align="centre">Objectif1<h6/>
+-<h6 align="centre">Objectif1<h6/>
 >- **Le but de l'organisme est de facilté l'intégartion des maliens à Sherbrooke.**
 >>- **Composition du Bureau:**
 >>>- **Président:** _Yiriba dit Yacouba Samake_
