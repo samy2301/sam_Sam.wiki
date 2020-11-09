@@ -7,4 +7,4 @@
 >>>- **Président:** _Yiriba dit Yacouba Samake_
 >>>- **Vice président:** _Nohoum Doumbia_
 
-<img width ="800" height ="500" src= "C:\Users\Utilisateur\Pictures\Camera Roll.jpg"><br>
+![Logo](https://user-images.githubusercontent.com/73468554/98606529-642c9380-22b5-11eb-98f4-e7957f4b2a07.png)
