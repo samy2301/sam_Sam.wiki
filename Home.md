@@ -6,4 +6,4 @@
 >>>- **Président:** _Yiriba dit Yacouba Samake_
 >>>- **Vice président:** _Nohoum Doumbia_
 
-
+- <img width ="800" height ="500" C:\Users\Utilisateur\Desktop\Association><br>
